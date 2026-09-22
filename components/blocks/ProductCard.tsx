@@ -16,8 +16,6 @@ interface ProductCardProps {
   name?: string | null
   /** Mapped from connected Product.image_url */
   image_url?: string | null
-  /** Optional alternate CMS title field */
-  ProductName?: string | null
   _metadata?: {
     key?: string
     displayName?: string
@@ -31,12 +29,11 @@ interface ProductCardProps {
 export default function ProductCard({
   name,
   image_url,
-  ProductName,
   _metadata,
   isPreview = false,
   contextMode = null,
 }: ProductCardProps) {
-  const productName = (name || ProductName || '').trim()
+  const productName = (name || '').trim()
   const imageUrl = (image_url || '').trim()
   const heading = productName || _metadata?.displayName || 'Product'
 

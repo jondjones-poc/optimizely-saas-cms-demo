@@ -160,7 +160,6 @@ export const compositionBlockFields = `
     }
     name
     image_url
-    ProductName
   }
 `
 
@@ -256,7 +255,6 @@ export const landingPageMainContentFields = `
     }
     name
     image_url
-    ProductName
   }
 `
 
