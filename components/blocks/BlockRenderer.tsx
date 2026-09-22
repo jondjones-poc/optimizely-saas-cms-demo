@@ -27,6 +27,7 @@ import ImageBlock from './Image'
 import Menu from './Menu'
 import Heading from './Heading'
 import Divider from './Divider'
+import ProductCard from './ProductCard'
 
 interface BlockRendererProps {
   component: any
@@ -166,6 +167,17 @@ const BlockRenderer = ({
           _gridDisplayName={component._gridDisplayName}
           isPreview={isPreview}
           contextMode={contextMode}
+        />
+      )
+    case 'ProductHero':
+      return (
+        <ProductCard
+          {...component}
+          _metadata={component._metadata}
+          _gridDisplayName={component._gridDisplayName}
+          isPreview={isPreview}
+          contextMode={contextMode}
+          _componentKey={component._metadata?.key}
         />
       )
     default:

@@ -23,6 +23,7 @@ export const BLOCK_COMPONENT_PATHS: Record<string, string> = {
   CallToActionOutput: 'components/blocks/CallToAction.tsx',
   PromoBlock: 'components/blocks/PromoBlock.tsx',
   demo_block: 'components/blocks/DemoBlock.tsx',
+  ProductHero: 'components/blocks/ProductCard.tsx',
 }
 
 /** Sub-components and libraries used inside each CMS block component. */
@@ -39,6 +40,7 @@ export const BLOCK_SUB_COMPONENTS: Record<string, string[]> = {
   CallToActionOutput: ['next/link', 'lucide-react (ArrowRight)', 'contexts/ThemeContext'],
   PromoBlock: ['framer-motion', 'contexts/ThemeContext'],
   demo_block: ['next/image', 'contexts/ThemeContext', 'contexts/BrandingContext'],
+  ProductHero: ['framer-motion (motion, AnimatePresence)'],
 }
 
 export const APP_LAYOUT_NODES: ComponentTreeNode[] = [

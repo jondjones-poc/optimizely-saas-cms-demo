@@ -153,6 +153,15 @@ export const compositionBlockFields = `
       }
     }
   }
+  ... on ProductHero {
+    _metadata {
+      key
+      displayName
+    }
+    name
+    image_url
+    ProductName
+  }
 `
 
 /** LandingPage TopContentArea blocks */
@@ -239,6 +248,15 @@ export const landingPageMainContentFields = `
       key
       displayName
     }
+  }
+  ... on ProductHero {
+    _metadata {
+      key
+      displayName
+    }
+    name
+    image_url
+    ProductName
   }
 `
 
